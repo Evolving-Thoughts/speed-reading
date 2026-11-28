@@ -8,3 +8,7 @@ playwright-report/
 .claude/skills/impeccable/scripts/bin/
 *.local
 .DS_Store
+
+# Impeccable lokal halten (eingebunden ueber claude-config/scripts/add-impeccable.ps1)
+.claude/skills/impeccable/
+.claude/agents/impeccable-*.md
